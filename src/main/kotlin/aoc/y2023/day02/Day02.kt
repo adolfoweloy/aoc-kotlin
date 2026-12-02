@@ -31,7 +31,7 @@ fun main() {
     }
 
     // test if implementation meets criteria from the description, like:
-    val testInput = readInput(2023, 2, "_test")
+    val testInput = readInput(2023, 2, "sample")
     check(part1(testInput) == 8)
     check(part2(testInput) == 2286)
 

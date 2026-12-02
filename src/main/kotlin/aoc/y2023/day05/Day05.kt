@@ -14,7 +14,7 @@ fun main() {
             }
 
     // checking test inputs
-    val testInput = readInput(2023, 5, "_test")
+    val testInput = readInput(2023, 5, "sample")
     check(part1(testInput) == 35L)
     check(part2(testInput) == 46L)
 

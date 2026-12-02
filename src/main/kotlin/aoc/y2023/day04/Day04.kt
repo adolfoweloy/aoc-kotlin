@@ -42,7 +42,7 @@ fun main() {
     }
 
     // checking test inputs
-    val testInput = readInput(2023, 4, "_test")
+    val testInput = readInput(2023, 4, "sample")
     check(part1(testInput) == 13)
     check(part2(testInput) == 30)
 

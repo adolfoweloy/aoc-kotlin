@@ -16,7 +16,7 @@ fun main() {
         .sum()
 
     // checking test inputs
-    val testInput = readInput(2023, 3, "_test")
+    val testInput = readInput(2023, 3, "sample")
     check(part1(testInput) == 4361)
     check(part2(testInput) == 467835)
 
