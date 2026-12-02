@@ -1,3 +1,6 @@
+package aoc.y2023.day05
+
+import aoc.common.*
 fun main() {
     fun part1(input: List<String>) = input.parsePart1()
         .let { (seeds, categoryMaps) -> seeds
@@ -11,12 +14,12 @@ fun main() {
             }
 
     // checking test inputs
-    val testInput = readInput("Day05_test")
+    val testInput = readInput(2023, 5, "_test")
     check(part1(testInput) == 35L)
     check(part2(testInput) == 46L)
 
     // print solutions
-    val input = readInput("Day05")
+    val input = readInput(2023, 5)
     part1(input).println() // run it and dye waiting for an OOM Exception
     part2(input).println()
 }

@@ -1,12 +1,15 @@
+package aoc.common
+
 import java.math.BigInteger
 import java.security.MessageDigest
 import kotlin.io.path.Path
 import kotlin.io.path.readLines
 
 /**
- * Reads lines from the given input txt file.
+ * Reads lines from inputs/<year>/dayNN<suffix>.txt, e.g. readInput(2023, 5, "_test").
  */
-fun readInput(name: String) = Path("src/$name.txt").readLines()
+fun readInput(year: Int, day: Int, suffix: String = "") =
+    Path("inputs/$year/day%02d$suffix.txt".format(day)).readLines()
 
 /**
  * Converts string to md5 hash.

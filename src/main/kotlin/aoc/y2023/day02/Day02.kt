@@ -1,3 +1,6 @@
+package aoc.y2023.day02
+
+import aoc.common.*
 import kotlin.math.max
 
 val rule = mapOf(
@@ -28,11 +31,11 @@ fun main() {
     }
 
     // test if implementation meets criteria from the description, like:
-    val testInput = readInput("Day02_test")
+    val testInput = readInput(2023, 2, "_test")
     check(part1(testInput) == 8)
     check(part2(testInput) == 2286)
 
-    val input = readInput("Day02")
+    val input = readInput(2023, 2)
     part1(input).println()
     part2(input).println()
 }

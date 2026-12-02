@@ -1,3 +1,6 @@
+package aoc.y2023.day01
+
+import aoc.common.*
 
 
 fun main() {
@@ -5,7 +8,7 @@ fun main() {
 
     fun part2(input: List<String>) = input.sumOf { getCalibrationValueFrom(it) }
 
-    val input = readInput("Day01")
+    val input = readInput(2023, 1)
     part1(input).println()
     part2(input).println()
 }

@@ -1,3 +1,6 @@
+package aoc.y2023.day03
+
+import aoc.common.*
 fun main() {
     fun part1(input: List<String>) = input.asSequence().parseMappings().partNumbers()
         .sumOf { it.first.value }
@@ -13,12 +16,12 @@ fun main() {
         .sum()
 
     // checking test inputs
-    val testInput = readInput("Day03_test")
+    val testInput = readInput(2023, 3, "_test")
     check(part1(testInput) == 4361)
     check(part2(testInput) == 467835)
 
     // print solutions
-    val input = readInput("Day03")
+    val input = readInput(2023, 3)
     part1(input).println()
     part2(input).println()
 }

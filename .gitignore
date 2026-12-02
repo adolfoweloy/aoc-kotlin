@@ -1,5 +1,5 @@
 .gradle
 .idea
 build
-src/**/*.txt
-src/Testing.ws.kts
+inputs/
+*.ws.kts

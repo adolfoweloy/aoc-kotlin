@@ -1,3 +1,6 @@
+package aoc.y2023.day04
+
+import aoc.common.*
 
 fun main() {
     fun part1(input: List<String>) = input.sumOf { findMatches(it).countPoints() }
@@ -39,12 +42,12 @@ fun main() {
     }
 
     // checking test inputs
-    val testInput = readInput("Day04_test")
+    val testInput = readInput(2023, 4, "_test")
     check(part1(testInput) == 13)
     check(part2(testInput) == 30)
 
     // print solutions
-    val input = readInput("Day04")
+    val input = readInput(2023, 4)
     part1(input).println()
     part2(input).println()
 }
