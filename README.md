@@ -17,7 +17,6 @@ inputs/                    puzzle inputs, NOT committed (see below)
 └── 2026/
     ├── day01.txt
     └── day01.sample.txt
-scripts/fetch-input.sh     downloads puzzle inputs
 ```
 
 Each day has its own package, so top-level helpers in one day never clash with
@@ -54,31 +53,20 @@ stay out of the repository too.
 It also isn't needed: your input for a puzzle never changes, so it can always be
 downloaded again.
 
-### Downloading inputs
+### Getting inputs
 
-`scripts/fetch-input.sh` downloads real inputs into `inputs/<year>/dayNN.txt`:
+Download them by hand while logged in to adventofcode.com:
 
-```bash
-scripts/fetch-input.sh 2           # day 2 of the current year
-scripts/fetch-input.sh 1-5 2023    # days 1 to 5 of 2023
-```
-
-It needs your adventofcode.com `session` cookie. Copy it from your browser's dev
-tools (Application/Storage → Cookies → `adventofcode.com`) into a `.aoc-session`
-file at the project root (gitignored), or export it as `AOC_SESSION`. The cookie
-lasts about a month; the script tells you when it has expired.
-
-Files that already exist are skipped, so each input is requested only once.
-Example inputs are part of the puzzle text and have to be copied by hand into
-`dayNN.sample.txt`.
+- Real input: open `https://adventofcode.com/<year>/day/<day>/input` and save it
+  as `inputs/<year>/dayNN.txt`.
+- Example: copy it from the puzzle text into `inputs/<year>/dayNN.sample.txt`.
 
 ## Starting a new day
 
-1. `scripts/fetch-input.sh <day>`
-2. Copy the puzzle's example into `inputs/<year>/dayNN.sample.txt`.
-3. Copy an existing day folder to `src/main/kotlin/aoc/y<year>/dayNN/`, then
+1. Save the real input and the example as described in [Getting inputs](#getting-inputs).
+2. Copy an existing day folder to `src/main/kotlin/aoc/y<year>/dayNN/`, then
    update the `package` line and the year and day in both `readInput` calls.
-4. Put the example's expected answers in the `check(...)` lines and solve.
+3. Put the example's expected answers in the `check(...)` lines and solve.
 
 [aoc]: https://adventofcode.com
 [aoc-about]: https://adventofcode.com/about
